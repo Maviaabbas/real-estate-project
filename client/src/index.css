@@ -1,0 +1,48 @@
+/* Purana @import hata kar ye teen lines likhein */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --text: #64748b;
+  --text-h: #0f172a;
+  --bg: #f8fafc; 
+  --border: #e2e8f0;
+  
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light; 
+  color: var(--text);
+  background-color: var(--bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: initial;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left; 
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-h);
+  margin: 0;
+}
+
+a {
+  transition: all 0.3s;
+}
